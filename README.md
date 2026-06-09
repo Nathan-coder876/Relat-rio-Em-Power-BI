@@ -1,4 +1,4 @@
-# Relatório Em Power BI
+# Relatorio Em Power BI
 
 # 📊 Dashboard de Performance de Vendas - Curso Power BI (Xperium)
 
